@@ -40,7 +40,7 @@ function makeReq(path, { method = "GET", body = undefined, cookie = "" } = {}) {
   const headers = new Headers();
   if (body !== undefined) headers.set("Content-Type", "application/json");
   if (cookie) headers.set("Cookie", cookie);
-  return new Request(`https://dev.atletico-highlights.pages.dev${path}`, {
+  return new Request(`https://dev.fcseoul-highlights.pages.dev${path}`, {
     method,
     headers,
     body: body !== undefined ? JSON.stringify(body) : undefined,
@@ -203,7 +203,7 @@ test("/dev proxy redirects /dev and /dev/admin, forwards assets and APIs, rewrit
 
   // 1. /dev -> 302 /dev/
   const r1 = await devProxy({
-    request: new Request("https://atletico-highlights.pages.dev/dev?foo=1"),
+    request: new Request("https://fcseoul-highlights.pages.dev/dev?foo=1"),
     env: {},
   });
   assert.equal(r1.status, 302);
@@ -211,7 +211,7 @@ test("/dev proxy redirects /dev and /dev/admin, forwards assets and APIs, rewrit
 
   // 2. /dev/admin -> 302 /dev/admin/
   const r2 = await devProxy({
-    request: new Request("https://atletico-highlights.pages.dev/dev/admin"),
+    request: new Request("https://fcseoul-highlights.pages.dev/dev/admin"),
     env: {},
   });
   assert.equal(r2.status, 302);
@@ -228,13 +228,13 @@ test("/dev proxy redirects /dev and /dev/admin, forwards assets and APIs, rewrit
       headers: {
         "Content-Type": "application/json",
         "Set-Cookie": "atleti_admin_session=abc; Path=/; HttpOnly",
-        Location: "https://dev.atletico-highlights.pages.dev/admin/",
+        Location: "https://dev.fcseoul-highlights.pages.dev/admin/",
       },
     });
   };
 
   const r3 = await devProxy({
-    request: new Request("https://atletico-highlights.pages.dev/dev/api/bug-reports?x=1", {
+    request: new Request("https://fcseoul-highlights.pages.dev/dev/api/bug-reports?x=1", {
       method: "POST",
       headers: { "Content-Type": "application/json", Cookie: "a=1" },
       body: JSON.stringify({ message: "hi" }),
@@ -242,7 +242,7 @@ test("/dev proxy redirects /dev and /dev/admin, forwards assets and APIs, rewrit
     env: {},
     fetchImpl: mockFetch,
   });
-  assert.equal(capturedUrl, "https://dev.atletico-highlights.pages.dev/api/bug-reports?x=1");
+  assert.equal(capturedUrl, "https://dev.fcseoul-highlights.pages.dev/api/bug-reports?x=1");
   assert.equal(capturedInit.method, "POST");
   assert.equal(capturedInit.headers.get("X-Dev-Proxy"), "1");
   assert.equal(r3.status, 201);
@@ -253,7 +253,7 @@ test("/dev proxy redirects /dev and /dev/admin, forwards assets and APIs, rewrit
   // 4. Loop guard: direct request on dev preview host falls through to next()
   let nextCalled = false;
   const r4 = await devProxy({
-    request: new Request("https://dev.atletico-highlights.pages.dev/dev/"),
+    request: new Request("https://dev.fcseoul-highlights.pages.dev/dev/"),
     env: {},
     next: () => {
       nextCalled = true;

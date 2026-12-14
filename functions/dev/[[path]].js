@@ -1,13 +1,13 @@
 /**
  * Cloudflare Pages Function proxy: serves the `dev` preview deployment under `/dev/*`
- * on the production domain (e.g., https://atletico-highlights.pages.dev/dev/).
+ * on the production domain (e.g., https://fcseoul-highlights.pages.dev/dev/).
  *
  * - Redirects `/dev` -> `/dev/` and `/dev/admin` -> `/dev/admin/` so relative assets resolve properly.
  * - Rewrites upstream redirects back under `/dev/*`.
- * - Guards against proxy loops when hit directly on `dev.atletico-highlights.pages.dev`.
+ * - Guards against proxy loops when hit directly on `dev.fcseoul-highlights.pages.dev`.
  */
 
-const DEFAULT_DEV_ORIGIN = "https://dev.atletico-highlights.pages.dev";
+const DEFAULT_DEV_ORIGIN = "https://dev.fcseoul-highlights.pages.dev";
 
 function getDevOrigin(env) {
   const configured = String(env?.DEV_PREVIEW_ORIGIN || DEFAULT_DEV_ORIGIN).trim().replace(/\/+$/, "");
