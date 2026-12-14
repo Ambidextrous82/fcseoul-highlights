@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>FC Seoul Highlights</title>
+  <meta name="description" content="K리그 하이라이트 · 쿠팡플레이 스포츠의 FC서울 공식 경기 하이라이트를 한곳에">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FC Seoul Highlights">
+  <meta property="og:title" content="FC Seoul Highlights">
+  <meta property="og:description" content="K리그 하이라이트 · 쿠팡플레이 스포츠의 FC서울 공식 경기 하이라이트를 한곳에">
+  <meta property="og:image" content="https://fcseoul-highlights.pages.dev/icons/og-banner.png?v=1">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://fcseoul-highlights.pages.dev/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0B0B0C">
+  <link rel="manifest" href="manifest.webmanifest?v=11">
+  <script>window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__deferredInstallPrompt=e;});</script>
+  <link rel="shortcut icon" type="image/png" href="icons/favicon-crest.png?v=10">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/favicon-crest.png?v=10">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=10">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="FC Seoul Highlights">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=23">
+  <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.7.4/kakao.min.js" crossorigin="anonymous" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a id="brand-reload" class="brand" href="./" aria-label="FC Seoul Highlights 새로고침" title="새로고침">
+        <img class="brand__logo" src="icons/icon-192.png?v=10" alt="FC Seoul Highlights 로고" width="34" height="34">
+        <h1 class="brand__title">FC SEOUL HIGHLIGHTS</h1>
+        <span id="env-badge" class="badge-env" hidden>DEV</span>
+      </a>
+      <div class="topbar__actions">
+        <div class="menu-wrap">
+          <button id="share-toggle" class="icon-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="share-menu" aria-label="공유" title="공유">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="18" cy="5" r="3"/>
+              <circle cx="6" cy="12" r="3"/>
+              <circle cx="18" cy="19" r="3"/>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+            </svg>
+          </button>
+          <div id="share-menu" class="popover-menu" role="menu" hidden>
+            <button id="share-link" class="popover-menu__item" type="button" role="menuitem">
+              <span class="popover-menu__icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+                </svg>
+              </span>
+              <span class="popover-menu__text">
+                <strong>링크 복사</strong>
+                <small>URL 바로 공유</small>
+              </span>
+            </button>
+            <button id="share-kakao" class="popover-menu__item" type="button" role="menuitem">
+              <span class="popover-menu__icon popover-menu__icon--kakao" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.85 5.31 4.64 6.72-.16.58-.58 2.1-.67 2.43-.11.41.15.4.32.29.13-.09 2.09-1.42 2.94-2 .89.13 1.81.2 2.77.2 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/>
+                </svg>
+              </span>
+              <span class="popover-menu__text">
+                <strong>카카오톡으로 공유</strong>
+                <small>하이라이트 카드 전송</small>
+              </span>
+            </button>
+            <button id="share-native" class="popover-menu__item" type="button" role="menuitem" hidden>
+              <span class="popover-menu__icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/>
+                  <polyline points="16 6 12 2 8 6"/>
+                  <line x1="12" y1="2" x2="12" y2="15"/>
+                </svg>
+              </span>
+              <span class="popover-menu__text">
+                <strong>다른 앱으로 공유</strong>
+                <small>기기 공유 메뉴 열기</small>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-wrap">
+          <button id="more-toggle" class="icon-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="more-menu" aria-label="메뉴" title="메뉴">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6"/>
+              <line x1="4" y1="12" x2="20" y2="12"/>
+              <line x1="4" y1="18" x2="20" y2="18"/>
+            </svg>
+          </button>
+          <div id="more-menu" class="popover-menu" role="menu" hidden>
+            <button id="push-toggle" class="popover-menu__item" type="button" role="menuitemcheckbox" aria-checked="false" aria-label="새 영상 푸시 알림">
+              <span class="popover-menu__icon popover-menu__icon--push" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/>
+                  <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>
+                </svg>
+              </span>
+              <span class="popover-menu__label">새 영상 푸시 알림</span>
+              <span class="switch-pill" aria-hidden="true"></span>
+            </button>
+            <button id="theme-toggle" class="popover-menu__item" type="button" role="menuitem" aria-label="테마 전환">
+              <span class="popover-menu__icon" aria-hidden="true">◐</span>
+              <span id="theme-toggle-label" class="popover-menu__label">라이트 모드로 전환</span>
+            </button>
+            <button id="bug-toggle" class="popover-menu__item" type="button" role="menuitem" aria-haspopup="dialog" aria-label="버그 리포트">
+              <span class="popover-menu__icon popover-menu__icon--bug" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m8 2 1.88 1.88"/>
+                  <path d="M14.12 3.88 16 2"/>
+                  <path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1"/>
+                  <path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6"/>
+                  <path d="M12 20v-9"/>
+                  <path d="M6.53 9C4.6 8.8 3 7.1 3 5"/>
+                  <path d="M6 13H2"/>
+                  <path d="M3 21c0-2.1 1.7-3.9 3.8-4"/>
+                  <path d="M20.97 5c0 2.1-1.6 3.8-3.5 4"/>
+                  <path d="M22 13h-4"/>
+                  <path d="M17.2 17c2.1.1 3.8 1.9 3.8 4"/>
+                </svg>
+              </span>
+              <span class="popover-menu__label">버그 리포트 &amp; 제안</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="install-banner" class="install-banner" hidden>
+    <span id="install-text" class="install-banner__text">홈 화면에 추가해 앱처럼 보세요</span>
+    <button id="install-action" class="install-action-btn" type="button" hidden>앱 설치</button>
+    <button id="install-close" class="icon-btn" type="button" aria-label="안내 닫기">✕</button>
+  </div>
+
+  <main class="container">
+    <div class="feed-meta" aria-live="polite">
+      <span class="chip"><span class="chip__label">Last Update</span> <span id="last-checked">불러오는 중…</span></span>
+    </div>
+    <section id="grid" class="grid" aria-label="하이라이트 목록"></section>
+
+    <section id="empty" class="empty" hidden>
+      <div class="empty__icon" aria-hidden="true">⚽</div>
+      <h2>아직 새로 올라온 경기 하이라이트가 없습니다.</h2>
+      <p id="empty-desc"></p>
+      <a class="btn" href="https://www.youtube.com/@atleticodemadrid" target="_blank" rel="noopener noreferrer">공식 채널 바로가기 ↗</a>
+    </section>
+
+    <section id="error" class="empty" hidden>
+      <div class="empty__icon" aria-hidden="true">⚠️</div>
+      <h2>데이터를 불러오지 못했습니다.</h2>
+      <p>잠시 후 새로고침해 주세요.</p>
+    </section>
+  </main>
+
+  <dialog id="bug-modal" class="modal" aria-labelledby="modal-title">
+    <div class="modal__card">
+      <div class="modal__header">
+        <h2 id="modal-title" class="modal__title">버그 리포트 &amp; 제안</h2>
+        <button id="modal-close" class="icon-btn" type="button" aria-label="닫기">✕</button>
+      </div>
+      <form id="bug-form" class="modal__form">
+        <p class="modal__desc">로그인 없이 바로 접수됩니다. 불편하신 점이나 개선 요청을 남겨주시면 빠르게 반영하겠습니다.</p>
+        <label class="modal__label" for="bug-content">내용 <span class="required">*</span></label>
+        <textarea id="bug-content" class="modal__textarea" rows="4" placeholder="예: 특정 영상 링크 오류, 스코어 배지 이상, 추가 기능 제안 등" required></textarea>
+        <label class="modal__label" for="bug-contact">연락처 / 이메일 <span class="optional">(선택)</span></label>
+        <input id="bug-contact" class="modal__input" type="text" placeholder="답변을 원하시면 입력해 주세요">
+        <div id="modal-status" class="modal__status" hidden></div>
+        <div class="modal__actions">
+          <button id="modal-submit" class="btn btn--submit" type="submit">제출하기</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog id="install-modal" class="modal" aria-labelledby="install-modal-title">
+    <div class="modal__card">
+      <div class="modal__header">
+        <h2 id="install-modal-title" class="modal__title">홈 화면에 앱 설치</h2>
+        <button id="install-modal-close" class="icon-btn" type="button" aria-label="닫기">✕</button>
+      </div>
+      <div class="modal__form">
+        <p id="install-modal-desc" class="modal__desc"></p>
+        <ol id="install-steps" class="install-steps"></ol>
+        <div class="modal__actions">
+          <button id="install-open-chrome" class="btn btn--submit" type="button" hidden>Chrome에서 열기</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js?v=28"></script>
+</body>
+</html>
