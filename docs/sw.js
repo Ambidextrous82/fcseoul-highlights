@@ -1,11 +1,11 @@
 /* Light service worker: network-first for both data and app shell so HTML/JS
    versions never go out of sync, with cache fallback when offline. */
-const CACHE = "fcseoul-shell-v34";
+const CACHE = "fcseoul-shell-v35";
 const SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=24",
-  "./app.js?v=29",
+  "./styles.css?v=25",
+  "./app.js?v=30",
   "./manifest.webmanifest?v=12",
   "./icons/favicon-crest.png?v=10",
   "./icons/icon-192.png?v=10",

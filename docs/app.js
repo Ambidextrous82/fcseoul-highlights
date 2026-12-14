@@ -119,16 +119,21 @@
     var span = el('span', 'badge-comp ' + (isKLeague ? 'badge-comp--laliga' : isAcl ? 'badge-comp--ucl' : 'badge-comp--default'));
     if (isKLeague) {
       var s1 = svgEl('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true' });
-      s1.appendChild(svgEl('path', { d: 'M11 2L3 14h5.5l-2 4L14 11H8.5L13 2z', fill: '#FFFFFF' }));
-      s1.appendChild(svgEl('path', { d: 'M18 2l-9 15h6.5l-2 5L22 14h-6L21 2z', fill: '#FFFFFF' }));
+      // K League shooting-star K mark (red left ribbon + white dynamic K wing)
+      s1.appendChild(svgEl('path', { d: 'M10.5 1.5L7.6 5.2L2 10.2L4.8 12.2L10.5 6.8Z', fill: '#EF1B24' }));
+      s1.appendChild(svgEl('path', { d: 'M22 3.8C15.5 4.2 8.2 9.4 4.8 18.8C7.1 15.8 9.2 14.3 10.2 14.3C11.4 14.3 15.8 18.8 20.4 20.5C16.2 15.8 13.8 12.7 13.8 11.4C13.8 10.1 17.5 7.1 22 3.8Z', fill: '#FFFFFF' }));
       span.appendChild(s1);
       span.appendChild(document.createTextNode('K LEAGUE 1'));
     } else if (isAcl) {
       var s2 = svgEl('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true' });
-      s2.appendChild(svgEl('circle', { cx: '12', cy: '12', r: '10', fill: 'none', stroke: '#FFFFFF', 'stroke-width': '1.6' }));
-      s2.appendChild(svgEl('polygon', { points: '12,6.5 13.6,10.2 17.5,10.5 14.5,13 15.4,16.8 12,14.8 8.6,16.8 9.5,13 6.5,10.5 10.4,10.2', fill: '#FFFFFF' }));
+      // ACL Two ribbon trophy silhouette
+      s2.appendChild(svgEl('path', { d: 'M6 2.5H18L15.8 14.2H8.2Z', fill: '#FFFFFF' }));
+      s2.appendChild(svgEl('path', { d: 'M6.2 4.2C3.4 4.8 3.2 9.5 7.4 12.8', fill: 'none', stroke: '#7DD3FC', 'stroke-width': '1.6', 'stroke-linecap': 'round' }));
+      s2.appendChild(svgEl('path', { d: 'M17.8 4.2C20.6 4.8 20.8 9.5 16.6 12.8', fill: 'none', stroke: '#7DD3FC', 'stroke-width': '1.6', 'stroke-linecap': 'round' }));
+      s2.appendChild(svgEl('path', { d: 'M8.5 15.2H15.5L16.2 17.2H7.8Z', fill: '#7DD3FC' }));
+      s2.appendChild(svgEl('rect', { x: '7', y: '18.2', width: '10', height: '3.3', rx: '0.6', fill: '#FFFFFF' }));
       span.appendChild(s2);
-      span.appendChild(document.createTextNode('ACL'));
+      span.appendChild(document.createTextNode('ACL2'));
     } else if (upper.indexOf('KOREA CUP') !== -1 || upper.indexOf('코리아컵') !== -1) {
       span.className = 'badge-comp badge-comp--copa';
       span.appendChild(document.createTextNode('KOREA CUP'));
