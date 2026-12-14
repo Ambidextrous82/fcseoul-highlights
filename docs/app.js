@@ -59,6 +59,25 @@
     updateThemeMeta(next);
   });
 
+  // ---- Score visibility toggle (persisted in localStorage) ----
+  var hideScores = false;
+  try { hideScores = localStorage.getItem(storagePrefix + 'hideScores') === 'true'; } catch (e) {}
+  function applyScoreVisibility(hidden) {
+    hideScores = !!hidden;
+    root.setAttribute('data-hide-scores', hideScores ? 'true' : 'false');
+    var scoreBtn = $('score-toggle');
+    if (scoreBtn) scoreBtn.setAttribute('aria-checked', hideScores ? 'true' : 'false');
+  }
+  applyScoreVisibility(hideScores);
+  var scoreToggleBtn = $('score-toggle');
+  if (scoreToggleBtn) {
+    scoreToggleBtn.addEventListener('click', function () {
+      var next = !hideScores;
+      applyScoreVisibility(next);
+      try { localStorage.setItem(storagePrefix + 'hideScores', next ? 'true' : 'false'); } catch (e) {}
+    });
+  }
+
   // ---- KST helpers ----
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function kst(iso) {
