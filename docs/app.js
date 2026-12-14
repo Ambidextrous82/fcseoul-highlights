@@ -12,8 +12,16 @@
     host === 'localhost' ||
     host === '127.0.0.1' ||
     (/\.pages\.dev$/i.test(host) && host.split('.').length >= 4);
-  if ($('env-badge') && isDevEnv) {
-    $('env-badge').hidden = false;
+  if (isDevEnv) {
+    if ($('env-badge')) $('env-badge').hidden = false;
+    document.title = 'FC Seoul DEV';
+    var appleTitle = document.querySelector('meta[name="apple-mobile-web-app-title"]');
+    if (appleTitle) appleTitle.setAttribute('content', 'FC Seoul DEV');
+    var appleIcon = document.querySelector('link[rel="apple-touch-icon"]');
+    if (appleIcon) appleIcon.setAttribute('href', 'icons/apple-touch-icon-dev.png?v=1');
+    document.querySelectorAll('link[rel="icon"], link[rel="shortcut icon"]').forEach(function (elLink) {
+      elLink.setAttribute('href', 'icons/icon-dev-192.png?v=1');
+    });
   }
 
   var brandReload = $('brand-reload');

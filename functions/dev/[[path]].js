@@ -52,6 +52,36 @@ export async function onRequest(context) {
   }
 
   const strippedPath = url.pathname.replace(/^\/dev(?=\/|$)/, "") || "/";
+
+  if (strippedPath === "/manifest.webmanifest") {
+    const devManifest = {
+      id: "/dev/",
+      name: "FC Seoul DEV",
+      short_name: "FC Seoul DEV",
+      description: "FC Seoul Highlights (DEV preview)",
+      start_url: "/dev/",
+      scope: "/dev/",
+      display: "standalone",
+      orientation: "portrait-primary",
+      theme_color: "#0B0B0C",
+      background_color: "#111113",
+      icons: [
+        { src: "/dev/icons/icon-dev-192.png?v=1", sizes: "192x192", type: "image/png", purpose: "any" },
+        { src: "/dev/icons/icon-dev-512.png?v=1", sizes: "512x512", type: "image/png", purpose: "any" },
+        { src: "/dev/icons/icon-maskable-dev-192.png?v=1", sizes: "192x192", type: "image/png", "purpose": "maskable" },
+        { src: "/dev/icons/icon-maskable-dev-512.png?v=1", sizes: "512x512", type: "image/png", "purpose": "maskable" },
+      ],
+    };
+    return new Response(JSON.stringify(devManifest, null, 2) + "\n", {
+      status: 200,
+      headers: {
+        "Content-Type": "application/manifest+json; charset=utf-8",
+        "Cache-Control": "no-store",
+        "X-Served-By": "cf-dev-proxy",
+      },
+    });
+  }
+
   const upstreamUrl = `${devOrigin}${strippedPath}${url.search}`;
 
   const upstreamHeaders = new Headers(request.headers);

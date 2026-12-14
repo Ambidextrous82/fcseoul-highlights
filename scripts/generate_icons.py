@@ -97,6 +97,45 @@ def _save_apple_touch(crop: Image.Image, path: Path, size: int = 180, fill_ratio
     print(f"wrote {path} ({size}x{size} opaque #0B0E1E iOS, {path.stat().st_size} bytes)")
 
 
+def _with_dev_badge(img: Image.Image, inset_ratio: float = 0.04) -> Image.Image:
+    """Overlay a crisp 'DEV' pill badge in the bottom-right corner within safe bounds."""
+    from PIL import ImageDraw, ImageFont
+
+    out = img.copy()
+    w, h = out.size
+    draw = ImageDraw.Draw(out)
+    pill_w = round(w * 0.44)
+    pill_h = round(h * 0.21)
+    inset = round(w * inset_ratio)
+    x2 = w - inset
+    y2 = h - inset
+    x1 = x2 - pill_w
+    y1 = y2 - pill_h
+    radius = round(pill_h * 0.42)
+    border = max(2, round(w * 0.015))
+    draw.rounded_rectangle([x1, y1, x2, y2], radius=radius, fill=(29, 78, 216, 255), outline=(255, 255, 255, 255), width=border)
+
+    font_size = round(pill_h * 0.64)
+    try:
+        font = ImageFont.truetype("/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc", font_size)
+    except Exception:
+        font = ImageFont.load_default()
+    text = "DEV"
+    tb = draw.textbbox((0, 0), text, font=font)
+    tw, th = tb[2] - tb[0], tb[3] - tb[1]
+    tx = x1 + (pill_w - tw) / 2 - tb[0]
+    ty = y1 + (pill_h - th) / 2 - tb[1]
+    draw.text((tx, ty), text, fill=(255, 255, 255, 255), font=font)
+    return out
+
+
+def _save_with_dev(src_path: Path, dev_path: Path, inset_ratio: float = 0.04) -> None:
+    img = Image.open(src_path).convert("RGBA")
+    dev_img = _with_dev_badge(img, inset_ratio=inset_ratio)
+    dev_img.save(dev_path, format="PNG", optimize=True)
+    print(f"wrote {dev_path} ({dev_img.size[0]}x{dev_img.size[1]} DEV, {dev_path.stat().st_size} bytes)")
+
+
 def main() -> None:
     if not MASTER_PATH.exists():
         raise FileNotFoundError(f"Master crest PNG not found: {MASTER_PATH}")
@@ -113,6 +152,12 @@ def main() -> None:
     _save_maskable(crop, circle, OUT_DIR / "icon-maskable-192.png", 192)
     _save_maskable(crop, circle, OUT_DIR / "icon-maskable-512.png", 512)
     _save_apple_touch(crop, OUT_DIR / "apple-touch-icon.png", 180)
+
+    _save_with_dev(OUT_DIR / "icon-192.png", OUT_DIR / "icon-dev-192.png", inset_ratio=0.04)
+    _save_with_dev(OUT_DIR / "icon-512.png", OUT_DIR / "icon-dev-512.png", inset_ratio=0.04)
+    _save_with_dev(OUT_DIR / "icon-maskable-192.png", OUT_DIR / "icon-maskable-dev-192.png", inset_ratio=0.14)
+    _save_with_dev(OUT_DIR / "icon-maskable-512.png", OUT_DIR / "icon-maskable-dev-512.png", inset_ratio=0.14)
+    _save_with_dev(OUT_DIR / "apple-touch-icon.png", OUT_DIR / "apple-touch-icon-dev.png", inset_ratio=0.07)
 
 
 if __name__ == "__main__":
