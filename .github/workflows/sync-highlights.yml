@@ -37,7 +37,11 @@ jobs:
           elif [ "$TARGET" = "dev" ]; then
             echo 'branches=["dev"]' >> "$GITHUB_OUTPUT"
           else
-            echo 'branches=["main","dev"]' >> "$GITHUB_OUTPUT"
+            if git ls-remote --exit-code --heads "https://github.com/${{ github.repository }}.git" dev >/dev/null 2>&1; then
+              echo 'branches=["main","dev"]' >> "$GITHUB_OUTPUT"
+            else
+              echo 'branches=["main"]' >> "$GITHUB_OUTPUT"
+            fi
           fi
 
   sync:
