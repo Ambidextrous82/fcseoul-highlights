@@ -1,9 +1,110 @@
 {
   "meta": {
     "channel_id": "UCYVxbD_KLbC39PPW9iTBcmQ",
-    "initialized_at": "2026-12-14T04:45:00Z",
-    "last_checked_at": "2026-12-14T05:00:28Z",
-    "elapsed_ms": 3907
+    "initialized_at": "2026-11-14T00:00:00Z",
+    "last_checked_at": "2026-12-14T05:06:04Z",
+    "elapsed_ms": 9569
   },
-  "highlights": []
+  "highlights": [
+    {
+      "video_id": "DDowtt3m_fs",
+      "title": "[K리그1] 38R 강원 vs 서울 풀 하이라이트",
+      "url": "https://www.youtube.com/watch?v=DDowtt3m_fs",
+      "thumbnail_url": "https://i.ytimg.com/vi/DDowtt3m_fs/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": null,
+      "duration": "11:48",
+      "published_at": "2026-12-06T11:00:22Z"
+    },
+    {
+      "video_id": "IxXqIil0nDw",
+      "title": "[30분 하이라이트] 하나은행 K리그1 2026 38R 강원 vs 서울 | Gangwon vs Seoul (26.12.06)",
+      "url": "https://www.youtube.com/watch?v=IxXqIil0nDw",
+      "thumbnail_url": "https://i.ytimg.com/vi/IxXqIil0nDw/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": null,
+      "duration": "18:37",
+      "published_at": "2026-12-06T09:00:33Z"
+    },
+    {
+      "video_id": "PC3Rg8B6qr8",
+      "title": "[K리그1] 38R 강원 vs 서울 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=PC3Rg8B6qr8",
+      "thumbnail_url": "https://i.ytimg.com/vi/PC3Rg8B6qr8/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": null,
+      "duration": "2:56",
+      "published_at": "2026-12-06T08:30:21Z"
+    },
+    {
+      "video_id": "WD9bfLNdsA0",
+      "title": "[ACL2] 서울 vs 멜버른 빅토리 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=WD9bfLNdsA0",
+      "thumbnail_url": "https://i.ytimg.com/vi/WD9bfLNdsA0/maxresdefault.jpg",
+      "competition": "ACL",
+      "score_badge": null,
+      "duration": "2:59",
+      "published_at": "2026-12-02T16:00:11Z"
+    },
+    {
+      "video_id": "kYdikgDxXEQ",
+      "title": "[K리그1] 37R 서울 vs 대전 풀 하이라이트",
+      "url": "https://www.youtube.com/watch?v=kYdikgDxXEQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/kYdikgDxXEQ/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": null,
+      "duration": "14:01",
+      "published_at": "2026-11-28T11:00:16Z"
+    },
+    {
+      "video_id": "PuUci2Dn9Xk",
+      "title": "[하이라이트/ENA SPORTS] 하나은행 K리그1 2026 37R 서울 vs 대전 | Seoul vs Daejeon (26.11.28)",
+      "url": "https://www.youtube.com/watch?v=PuUci2Dn9Xk",
+      "thumbnail_url": "https://i.ytimg.com/vi/PuUci2Dn9Xk/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": null,
+      "duration": "26:10",
+      "published_at": "2026-11-28T09:00:34Z"
+    },
+    {
+      "video_id": "EQVIb5n_Q4s",
+      "title": "[하이라이트/SBS] 하나은행 K리그1 2026 37R 서울 vs 대전 | Seoul vs Daejeon (26.11.28)",
+      "url": "https://www.youtube.com/watch?v=EQVIb5n_Q4s",
+      "thumbnail_url": "https://i.ytimg.com/vi/EQVIb5n_Q4s/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": null,
+      "duration": "22:53",
+      "published_at": "2026-11-28T09:00:02Z"
+    },
+    {
+      "video_id": "OljN1SKsPaI",
+      "title": "[K리그1] 37R 서울 vs 대전 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=OljN1SKsPaI",
+      "thumbnail_url": "https://i.ytimg.com/vi/OljN1SKsPaI/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": null,
+      "duration": "2:58",
+      "published_at": "2026-11-28T08:30:21Z"
+    },
+    {
+      "video_id": "zI-uiBJojjE",
+      "title": "[ACL2] 페르시브 vs 서울 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=zI-uiBJojjE",
+      "thumbnail_url": "https://i.ytimg.com/vi/zI-uiBJojjE/maxresdefault.jpg",
+      "competition": "ACL",
+      "score_badge": null,
+      "duration": "2:52",
+      "published_at": "2026-11-25T18:15:30Z"
+    },
+    {
+      "video_id": "EzAAl7yf8rs",
+      "title": "[30분 하이라이트] 하나은행 K리그1 2026 36R 전북 vs 서울 | Jeonbuk vs Seoul (26.11.21)",
+      "url": "https://www.youtube.com/watch?v=EzAAl7yf8rs",
+      "thumbnail_url": "https://i.ytimg.com/vi/EzAAl7yf8rs/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": null,
+      "duration": "25:54",
+      "published_at": "2026-11-21T09:00:06Z"
+    }
+  ]
 }
