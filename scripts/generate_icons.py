@@ -16,7 +16,7 @@ import math
 from pathlib import Path
 from PIL import Image
 
-DARK_NAVY = (11, 14, 30, 255)  # #0B0E1E (matches manifest background_color)
+DARK_NAVY = (11, 11, 12, 255)  # #0B0B0C (matches FC Seoul dark background)
 TRANSPARENT = (0, 0, 0, 0)
 
 ROOT = Path(__file__).resolve().parent.parent
