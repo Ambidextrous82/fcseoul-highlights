@@ -267,8 +267,8 @@ body {
   box-shadow: 0 2px 8px rgba(0, 0, 0, .35);
 }
 .badge-comp svg { width: 14px; height: 14px; flex-shrink: 0; }
-.badge-comp--laliga { background: #FF4B44; }
-.badge-comp--ucl { background: #000B4F; border: 1px solid #3B4CCA; }
+.badge-comp--laliga { background: #15233E; border: 1px solid rgba(255, 255, 255, .2); }
+.badge-comp--ucl { background: #002D72; border: 1px solid #38BDF8; }
 .badge-comp--copa { background: #1B2440; color: #F5D061; border: 1px solid rgba(245, 208, 97, .35); }
 .badge-comp--uel { background: #1A1A1A; color: #FF6B00; border: 1px solid rgba(255, 107, 0, .4); }
 .badge-comp--default { background: #272E61; border: 1px solid rgba(255, 255, 255, .25); }
@@ -291,6 +291,7 @@ body {
   align-self: flex-start; background: var(--red); color: #fff; font-weight: 800;
   font-size: .95rem; padding: 3px 12px; border-radius: 999px; letter-spacing: .02em;
 }
+:root[data-hide-scores="true"] .badge-score { display: none; }
 .card__title {
   margin: 0; font-size: 1rem; line-height: 1.4;
   display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;

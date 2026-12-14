@@ -1,6 +1,6 @@
 {
   "name": "FC Seoul Highlights",
-  "short_name": "FC Seoul",
+  "short_name": "FC Seoul Highlights",
   "description": "FC Seoul official match highlights, linked straight to YouTube.",
   "start_url": "./",
   "scope": "./",

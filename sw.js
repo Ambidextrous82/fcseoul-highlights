@@ -1,12 +1,12 @@
 /* Light service worker: network-first for both data and app shell so HTML/JS
    versions never go out of sync, with cache fallback when offline. */
-const CACHE = "atleti-shell-v33";
+const CACHE = "fcseoul-shell-v36";
 const SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=23",
-  "./app.js?v=28",
-  "./manifest.webmanifest?v=11",
+  "./styles.css?v=25",
+  "./app.js?v=31",
+  "./manifest.webmanifest?v=12",
   "./icons/favicon-crest.png?v=10",
   "./icons/icon-192.png?v=10",
   "./icons/icon-512.png?v=10",
@@ -92,7 +92,7 @@ self.addEventListener("push", (event) => {
   const title = payload.title || "새 경기 하이라이트 등록";
   const body = payload.body || "새로운 경기 하이라이트가 올라왔습니다. 지금 확인해 보세요!";
   const targetUrl = payload.url || self.registration.scope || "./";
-  const tag = payload.tag || "atleti-highlight-push";
+  const tag = payload.tag || "fcseoul-highlight-push";
 
   event.waitUntil(
     self.registration.showNotification(title, {

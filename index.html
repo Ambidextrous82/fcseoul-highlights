@@ -15,7 +15,7 @@
   <meta property="og:url" content="https://fcseoul-highlights.pages.dev/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0B0B0C">
-  <link rel="manifest" href="manifest.webmanifest?v=11">
+  <link rel="manifest" href="manifest.webmanifest?v=12">
   <script>window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__deferredInstallPrompt=e;});</script>
   <link rel="shortcut icon" type="image/png" href="icons/favicon-crest.png?v=10">
   <link rel="icon" type="image/png" sizes="192x192" href="icons/favicon-crest.png?v=10">
@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=23">
+  <link rel="stylesheet" href="styles.css?v=25">
   <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.7.4/kakao.min.js" crossorigin="anonymous" defer></script>
 </head>
 <body>
@@ -98,6 +98,17 @@
             </svg>
           </button>
           <div id="more-menu" class="popover-menu" role="menu" hidden>
+            <button id="score-toggle" class="popover-menu__item" type="button" role="menuitemcheckbox" aria-checked="false" aria-label="스코어 숨기기">
+              <span class="popover-menu__icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/>
+                  <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/>
+                  <line x1="1" y1="1" x2="23" y2="23"/>
+                </svg>
+              </span>
+              <span class="popover-menu__label">스코어 숨기기</span>
+              <span class="switch-pill" aria-hidden="true"></span>
+            </button>
             <button id="push-toggle" class="popover-menu__item" type="button" role="menuitemcheckbox" aria-checked="false" aria-label="새 영상 푸시 알림">
               <span class="popover-menu__icon popover-menu__icon--push" aria-hidden="true">
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -152,7 +163,7 @@
       <div class="empty__icon" aria-hidden="true">⚽</div>
       <h2>아직 새로 올라온 경기 하이라이트가 없습니다.</h2>
       <p id="empty-desc"></p>
-      <a class="btn" href="https://www.youtube.com/@atleticodemadrid" target="_blank" rel="noopener noreferrer">공식 채널 바로가기 ↗</a>
+      <a class="btn" href="https://www.youtube.com/@kleaguehighlights" target="_blank" rel="noopener noreferrer">공식 채널 바로가기 ↗</a>
     </section>
 
     <section id="error" class="empty" hidden>
@@ -200,6 +211,6 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="app.js?v=28"></script>
+  <script src="app.js?v=31"></script>
 </body>
 </html>
