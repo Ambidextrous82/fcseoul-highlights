@@ -1,9 +1,9 @@
 {
   "meta": {
     "channel_id": "UCYVxbD_KLbC39PPW9iTBcmQ",
-    "initialized_at": "2026-11-14T00:00:00Z",
-    "last_checked_at": "2026-12-14T05:06:04Z",
-    "elapsed_ms": 9569
+    "initialized_at": "2026-09-14T00:00:00Z",
+    "last_checked_at": "2026-12-14T05:15:32Z",
+    "elapsed_ms": 18616
   },
   "highlights": [
     {
@@ -97,6 +97,16 @@
       "published_at": "2026-11-25T18:15:30Z"
     },
     {
+      "video_id": "bQKS5pOwQYE",
+      "title": "[K리그1] 36R 전북 vs 서울 풀 하이라이트",
+      "url": "https://www.youtube.com/watch?v=bQKS5pOwQYE",
+      "thumbnail_url": "https://i.ytimg.com/vi/bQKS5pOwQYE/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "0-1",
+      "duration": "12:23",
+      "published_at": "2026-11-21T11:00:12Z"
+    },
+    {
       "video_id": "EzAAl7yf8rs",
       "title": "[30분 하이라이트] 하나은행 K리그1 2026 36R 전북 vs 서울 | Jeonbuk vs Seoul (26.11.21)",
       "url": "https://www.youtube.com/watch?v=EzAAl7yf8rs",
@@ -105,6 +115,236 @@
       "score_badge": "0-1",
       "duration": "25:54",
       "published_at": "2026-11-21T09:00:06Z"
+    },
+    {
+      "video_id": "SI0I0tu851U",
+      "title": "[K리그1] 36R 전북 vs 서울 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=SI0I0tu851U",
+      "thumbnail_url": "https://i.ytimg.com/vi/SI0I0tu851U/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "0-1",
+      "duration": "2:59",
+      "published_at": "2026-11-21T08:30:27Z"
+    },
+    {
+      "video_id": "NQpW7xN8nGk",
+      "title": "[K리그1] 35R 서울 vs 울산 풀 하이라이트",
+      "url": "https://www.youtube.com/watch?v=NQpW7xN8nGk",
+      "thumbnail_url": "https://i.ytimg.com/vi/NQpW7xN8nGk/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "1-2",
+      "duration": "11:26",
+      "published_at": "2026-11-08T11:00:05Z"
+    },
+    {
+      "video_id": "pR8gU0RcEcI",
+      "title": "[30분 하이라이트] 하나은행 K리그1 2026 35R 서울 vs 울산 | Seoul vs Ulsan (26.11.08)",
+      "url": "https://www.youtube.com/watch?v=pR8gU0RcEcI",
+      "thumbnail_url": "https://i.ytimg.com/vi/pR8gU0RcEcI/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "1-2",
+      "duration": "23:18",
+      "published_at": "2026-11-08T09:19:17Z"
+    },
+    {
+      "video_id": "RQDmuXIyPeE",
+      "title": "[K리그1] 35R 서울 vs 울산 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=RQDmuXIyPeE",
+      "thumbnail_url": "https://i.ytimg.com/vi/RQDmuXIyPeE/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "1-2",
+      "duration": "2:34",
+      "published_at": "2026-11-08T08:30:10Z"
+    },
+    {
+      "video_id": "kroo-9EU46o",
+      "title": "[ACL2] 서울 vs 비엣텔 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=kroo-9EU46o",
+      "thumbnail_url": "https://i.ytimg.com/vi/kroo-9EU46o/maxresdefault.jpg",
+      "competition": "ACL",
+      "score_badge": "3-0",
+      "duration": "2:59",
+      "published_at": "2026-11-04T16:00:20Z"
+    },
+    {
+      "video_id": "IPXFpczj6IY",
+      "title": "[K리그1] 34R 서울 vs 인천 풀 하이라이트",
+      "url": "https://www.youtube.com/watch?v=IPXFpczj6IY",
+      "thumbnail_url": "https://i.ytimg.com/vi/IPXFpczj6IY/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "0-1",
+      "duration": "13:05",
+      "published_at": "2026-11-01T13:30:16Z"
+    },
+    {
+      "video_id": "ictV6bZ9Uh4",
+      "title": "[30분 하이라이트] 하나은행 K리그1 2026 34R 서울 vs 인천 | Seoul vs Incheon (26.11.01)",
+      "url": "https://www.youtube.com/watch?v=ictV6bZ9Uh4",
+      "thumbnail_url": "https://i.ytimg.com/vi/ictV6bZ9Uh4/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "0-1",
+      "duration": "33:50",
+      "published_at": "2026-11-01T11:30:29Z"
+    },
+    {
+      "video_id": "NQkQmWVhJyk",
+      "title": "[K리그1] 34R 서울 vs 인천 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=NQkQmWVhJyk",
+      "thumbnail_url": "https://i.ytimg.com/vi/NQkQmWVhJyk/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "0-1",
+      "duration": "2:42",
+      "published_at": "2026-11-01T11:00:27Z"
+    },
+    {
+      "video_id": "JEfmTz8tiZU",
+      "title": "[ACL2] 비엣텔 vs 서울 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=JEfmTz8tiZU",
+      "thumbnail_url": "https://i.ytimg.com/vi/JEfmTz8tiZU/maxresdefault.jpg",
+      "competition": "ACL",
+      "score_badge": "0-5",
+      "duration": "2:56",
+      "published_at": "2026-10-28T18:30:24Z"
+    },
+    {
+      "video_id": "AOC3X6DuOhU",
+      "title": "[K리그1] 33R 서울 vs 강원 풀 하이라이트",
+      "url": "https://www.youtube.com/watch?v=AOC3X6DuOhU",
+      "thumbnail_url": "https://i.ytimg.com/vi/AOC3X6DuOhU/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "1-1",
+      "duration": "13:35",
+      "published_at": "2026-10-24T11:00:03Z"
+    },
+    {
+      "video_id": "CSIzefuC7F4",
+      "title": "[30분 하이라이트] 하나은행 K리그1 2026 33R 서울 vs 강원 | Seoul vs Gangwon (26.10.24)",
+      "url": "https://www.youtube.com/watch?v=CSIzefuC7F4",
+      "thumbnail_url": "https://i.ytimg.com/vi/CSIzefuC7F4/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "1-1",
+      "duration": "24:17",
+      "published_at": "2026-10-24T10:29:56Z"
+    },
+    {
+      "video_id": "GnYTxT1mxAY",
+      "title": "[K리그1] 33R 서울 vs 강원 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=GnYTxT1mxAY",
+      "thumbnail_url": "https://i.ytimg.com/vi/GnYTxT1mxAY/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "1-1",
+      "duration": "2:38",
+      "published_at": "2026-10-24T08:30:13Z"
+    },
+    {
+      "video_id": "uD5Wi2aU2GY",
+      "title": "[K리그1] 32R 서울 vs 김천 풀 하이라이트",
+      "url": "https://www.youtube.com/watch?v=uD5Wi2aU2GY",
+      "thumbnail_url": "https://i.ytimg.com/vi/uD5Wi2aU2GY/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "1-1",
+      "duration": "13:32",
+      "published_at": "2026-10-18T13:30:12Z"
+    },
+    {
+      "video_id": "SsE7HsDMVn0",
+      "title": "[30분 하이라이트] 하나은행 K리그1 2026 32R 서울 vs 김천 | Seoul vs Gimcheon (26.10.18)",
+      "url": "https://www.youtube.com/watch?v=SsE7HsDMVn0",
+      "thumbnail_url": "https://i.ytimg.com/vi/SsE7HsDMVn0/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "1-1",
+      "duration": "25:07",
+      "published_at": "2026-10-18T12:09:20Z"
+    },
+    {
+      "video_id": "Pag3uTMXA-g",
+      "title": "[K리그1] 32R 서울 vs 김천 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=Pag3uTMXA-g",
+      "thumbnail_url": "https://i.ytimg.com/vi/Pag3uTMXA-g/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "1-1",
+      "duration": "2:47",
+      "published_at": "2026-10-18T11:00:32Z"
+    },
+    {
+      "video_id": "3ZbnayTmEvI",
+      "title": "[ACL 2] 멜버른 빅토리 vs 서울 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=3ZbnayTmEvI",
+      "thumbnail_url": "https://i.ytimg.com/vi/3ZbnayTmEvI/maxresdefault.jpg",
+      "competition": "ACL",
+      "score_badge": "3-0",
+      "duration": "2:59",
+      "published_at": "2026-10-14T14:00:17Z"
+    },
+    {
+      "video_id": "G5IlqJw6oTw",
+      "title": "[K리그1] 31R 서울 vs 제주 풀 하이라이트",
+      "url": "https://www.youtube.com/watch?v=G5IlqJw6oTw",
+      "thumbnail_url": "https://i.ytimg.com/vi/G5IlqJw6oTw/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "2-1",
+      "duration": "13:00",
+      "published_at": "2026-10-10T11:00:01Z"
+    },
+    {
+      "video_id": "evw_HxDNtIo",
+      "title": "[30분 하이라이트] 하나은행 K리그1 2026 31R 서울 vs 제주 | Seoul vs Jeju (26.10.10)",
+      "url": "https://www.youtube.com/watch?v=evw_HxDNtIo",
+      "thumbnail_url": "https://i.ytimg.com/vi/evw_HxDNtIo/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "2-1",
+      "duration": "22:28",
+      "published_at": "2026-10-10T09:00:06Z"
+    },
+    {
+      "video_id": "NM7SGU2o4jw",
+      "title": "[K리그1] 31R 서울 vs 제주 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=NM7SGU2o4jw",
+      "thumbnail_url": "https://i.ytimg.com/vi/NM7SGU2o4jw/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "2-1",
+      "duration": "2:59",
+      "published_at": "2026-10-10T08:30:40Z"
+    },
+    {
+      "video_id": "MkS7ZYSAQXw",
+      "title": "[K리그1] 30R 포항 vs 서울 풀 하이라이트",
+      "url": "https://www.youtube.com/watch?v=MkS7ZYSAQXw",
+      "thumbnail_url": "https://i.ytimg.com/vi/MkS7ZYSAQXw/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "0-0",
+      "duration": "13:40",
+      "published_at": "2026-09-20T16:00:30Z"
+    },
+    {
+      "video_id": "x78GTexjMKA",
+      "title": "[30분 하이라이트] 하나은행 K리그1 2026 30R 포항 vs 서울 | Pohang vs Seoul (26.09.20)",
+      "url": "https://www.youtube.com/watch?v=x78GTexjMKA",
+      "thumbnail_url": "https://i.ytimg.com/vi/x78GTexjMKA/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "0-0",
+      "duration": "26:22",
+      "published_at": "2026-09-20T14:11:17Z"
+    },
+    {
+      "video_id": "Ei8Ja6dy4fc",
+      "title": "[K리그1] 30R 포항 vs 서울 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=Ei8Ja6dy4fc",
+      "thumbnail_url": "https://i.ytimg.com/vi/Ei8Ja6dy4fc/maxresdefault.jpg",
+      "competition": "K League 1",
+      "score_badge": "0-0",
+      "duration": "2:59",
+      "published_at": "2026-09-20T13:15:23Z"
+    },
+    {
+      "video_id": "1LWrPMRFQDA",
+      "title": "[ACL 2] 서울 vs 페르시브 2분 하이라이트",
+      "url": "https://www.youtube.com/watch?v=1LWrPMRFQDA",
+      "thumbnail_url": "https://i.ytimg.com/vi/1LWrPMRFQDA/maxresdefault.jpg",
+      "competition": "ACL",
+      "score_badge": "0-1",
+      "duration": "3:00",
+      "published_at": "2026-09-16T16:47:36Z"
     }
   ]
 }
