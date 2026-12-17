@@ -1,4 +1,4 @@
-"""Daily bug report triage CLI for Atletico Highlights (/admin API).
+"""Daily bug report triage CLI for FC Seoul Highlights (/admin API).
 
 Usage:
     python3 scripts/triage_bug_reports.py fetch [--status open,reviewing] [--format markdown|json]
@@ -338,7 +338,7 @@ def _require_env(name: str) -> str:
 
 
 def main(argv: Optional[list[str]] = None) -> int:
-    parser = argparse.ArgumentParser(description="Atletico Highlights admin bug report triage CLI")
+    parser = argparse.ArgumentParser(description="FC Seoul Highlights admin bug report triage CLI")
     parser.add_argument(
         "--base-url",
         default=os.environ.get("ADMIN_BASE_URL", DEFAULT_BASE_URL),

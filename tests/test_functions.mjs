@@ -285,7 +285,7 @@ test("Web Push config, subscribe, dedup sent-check, prune, and unsubscribe lifec
   assert.equal(cfg.publicKey, "BTestPublicKeyExample1234567890");
 
   // 2. Subscriptions endpoint rejects unauthenticated calls
-  const unauth = await getSubs({ request: new Request("https://atletico-highlights.pages.dev/api/push/subscriptions"), env });
+  const unauth = await getSubs({ request: new Request("https://fcseoul-highlights.pages.dev/api/push/subscriptions"), env });
   assert.equal(unauth.status, 401);
 
   // 3. Subscribe prod + dev devices
@@ -316,7 +316,7 @@ test("Web Push config, subscribe, dedup sent-check, prune, and unsubscribe lifec
   // 4. Filter subscriptions by env with Bearer auth
   const prodList = await (
     await getSubs({
-      request: new Request("https://atletico-highlights.pages.dev/api/push/subscriptions?env=prod", { headers: authHeaders }),
+      request: new Request("https://fcseoul-highlights.pages.dev/api/push/subscriptions?env=prod", { headers: authHeaders }),
       env,
     })
   ).json();
@@ -326,14 +326,14 @@ test("Web Push config, subscribe, dedup sent-check, prune, and unsubscribe lifec
   // 5. Per-match dedup check -> mark -> check
   const sCheck1 = await (
     await getSent({
-      request: new Request("https://atletico-highlights.pages.dev/api/push/sent?env=prod&key=espn:401915366", { headers: authHeaders }),
+      request: new Request("https://fcseoul-highlights.pages.dev/api/push/sent?env=prod&key=espn:401915366", { headers: authHeaders }),
       env,
     })
   ).json();
   assert.equal(sCheck1.alreadySent, false);
 
   const sMark = await postSent({
-    request: new Request("https://atletico-highlights.pages.dev/api/push/sent", {
+    request: new Request("https://fcseoul-highlights.pages.dev/api/push/sent", {
       method: "POST",
       headers: { ...authHeaders, "Content-Type": "application/json" },
       body: JSON.stringify({ env: "prod", matchKey: "espn:401915366", title: "PSV vs AT 마드리드" }),
@@ -344,7 +344,7 @@ test("Web Push config, subscribe, dedup sent-check, prune, and unsubscribe lifec
 
   const sCheck2 = await (
     await getSent({
-      request: new Request("https://atletico-highlights.pages.dev/api/push/sent?env=prod&key=espn:401915366", { headers: authHeaders }),
+      request: new Request("https://fcseoul-highlights.pages.dev/api/push/sent?env=prod&key=espn:401915366", { headers: authHeaders }),
       env,
     })
   ).json();
@@ -353,7 +353,7 @@ test("Web Push config, subscribe, dedup sent-check, prune, and unsubscribe lifec
   // 6. Prune & unsubscribe
   const pruneRes = await (
     await postPrune({
-      request: new Request("https://atletico-highlights.pages.dev/api/push/prune", {
+      request: new Request("https://fcseoul-highlights.pages.dev/api/push/prune", {
         method: "POST",
         headers: { ...authHeaders, "Content-Type": "application/json" },
         body: JSON.stringify({ endpoints: ["https://fcm.googleapis.com/fcm/send/dev1"] }),
@@ -374,7 +374,7 @@ test("Web Push config, subscribe, dedup sent-check, prune, and unsubscribe lifec
 
   const emptyList = await (
     await getSubs({
-      request: new Request("https://atletico-highlights.pages.dev/api/push/subscriptions", { headers: authHeaders }),
+      request: new Request("https://fcseoul-highlights.pages.dev/api/push/subscriptions", { headers: authHeaders }),
       env,
     })
   ).json();

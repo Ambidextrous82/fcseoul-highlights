@@ -37,7 +37,7 @@ def test_summarize_and_format_markdown():
                 "createdAt": "2026-12-10T15:27:15.426Z",
                 "message": "일부 영상에서 라리가 배지가 안보임",
                 "screen": "360x697",
-                "pageUrl": "https://atletico-highlights.pages.dev/",
+                "pageUrl": "https://fcseoul-highlights.pages.dev/",
                 "adminNote": "",
             },
             {
@@ -47,7 +47,7 @@ def test_summarize_and_format_markdown():
                 "createdAt": "2026-12-10T07:31:10.062Z",
                 "message": "테스트용",
                 "screen": "360x697",
-                "pageUrl": "https://dev.atletico-highlights.pages.dev/",
+                "pageUrl": "https://dev.fcseoul-highlights.pages.dev/",
                 "adminNote": "",
             },
             {

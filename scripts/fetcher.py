@@ -258,7 +258,7 @@ def uploads_playlist_id(channel_id: str) -> str:
     return cid
 
 
-def parse_playlist_items(payload: dict, source: str = "atletico") -> List[Video]:
+def parse_playlist_items(payload: dict, source: str = "kleague") -> List[Video]:
     """Parse YouTube Data API v3 playlistItems.list JSON into Video objects."""
     videos: List[Video] = []
     for item in payload.get("items") or []:
@@ -289,7 +289,7 @@ class YouTubePlaylistApiSource(VideoFetcher):
         max_results: int = 25,
         timeout: float = 10.0,
         client=None,
-        source: str = "atletico",
+        source: str = "kleague",
     ):
         self.channel_id = channel_id
         self.playlist_id = uploads_playlist_id(channel_id)
@@ -337,7 +337,7 @@ class ApiWithRssFallbackSource(VideoFetcher):
     def __init__(
         self,
         channel_id: str,
-        source: str = "atletico",
+        source: str = "kleague",
         timeout: float = 15.0,
         api_key: str | None = None,
         max_results: int = 25,
