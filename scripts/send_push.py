@@ -1,4 +1,4 @@
-"""Spoiler-free Web Push notification sender for Atletico Highlights (VAPID / pywebpush).
+"""Spoiler-free Web Push notification sender for FC Seoul Highlights (VAPID / pywebpush).
 
 Usage:
     python3 scripts/send_push.py notify --env prod --added-file /tmp/added.json
@@ -7,12 +7,13 @@ Usage:
 Environment variables:
     VAPID_PRIVATE_KEY      Required. Base64url P-256 private key.
     PUSH_DISPATCH_SECRET   Required. Shared secret for /api/push/* dispatch endpoints.
-    PUSH_BASE_URL          Optional. Defaults to https://atletico-highlights.pages.dev
-    VAPID_SUBJECT          Optional. Defaults to mailto:admin@atletico-highlights.pages.dev
+    PUSH_BASE_URL          Optional. Defaults to https://fcseoul-highlights.pages.dev
+    VAPID_SUBJECT          Optional. Defaults to mailto:admin@fcseoul-highlights.pages.dev
 """
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
 import os
 import re
@@ -120,7 +121,7 @@ def build_spoiler_free_payload(
         "title": title,
         "body": body,
         "url": target_url,
-        "tag": f"atleti-{env_name}-{mkey}",
+        "tag": f"fcseoul-{env_name}-{mkey}",
         "matchKey": mkey,
     }
 
@@ -146,7 +147,7 @@ def _dispatch_client(base_url: str, secret: str, timeout: float = 15.0) -> httpx
         headers={
             "Authorization": f"Bearer {secret}",
             "Accept": "application/json",
-            "User-Agent": "AtletiPushDispatcher/1.0 (+https://atletico-highlights.pages.dev)",
+            "User-Agent": "FCSeoulPushDispatcher/1.0 (+https://fcseoul-highlights.pages.dev)",
         },
     )
 
@@ -158,20 +159,29 @@ def send_web_push_batch(
     vapid_private_key: str,
     vapid_subject: str = DEFAULT_VAPID_SUBJECT,
     webpush_fn=None,
+    max_workers: int = 16,
 ) -> tuple[int, list[str]]:
-    """Send payload to all subscriptions; return (sent_count, dead_endpoints_to_prune)."""
+    """Send payload to all subscriptions in parallel; return (sent_count, dead_endpoints_to_prune)."""
     if webpush_fn is None:
         from pywebpush import webpush as webpush_fn  # type: ignore
+
+    valid_subs = [
+        sub
+        for sub in subscriptions
+        if sub.get("endpoint")
+        and (sub.get("keys") or {}).get("p256dh")
+        and (sub.get("keys") or {}).get("auth")
+    ]
+    if not valid_subs:
+        return 0, []
 
     data_json = json.dumps(payload, ensure_ascii=False)
     sent = 0
     dead_endpoints: list[str] = []
 
-    for sub in subscriptions:
-        endpoint = sub.get("endpoint")
-        keys = sub.get("keys") or {}
-        if not endpoint or not keys.get("p256dh") or not keys.get("auth"):
-            continue
+    def _send_one(sub: dict[str, Any]) -> tuple[bool, Optional[str]]:
+        endpoint = sub["endpoint"]
+        keys = sub["keys"]
         try:
             webpush_fn(
                 subscription_info={"endpoint": endpoint, "keys": keys},
@@ -180,14 +190,24 @@ def send_web_push_batch(
                 vapid_claims={"sub": vapid_subject},
                 ttl=60 * 60 * 6,
             )
-            sent += 1
+            return True, None
         except Exception as exc:
             resp = getattr(exc, "response", None)
             status = getattr(resp, "status_code", None)
             if status in (404, 410):
-                dead_endpoints.append(endpoint)
-            else:
-                print(f"Push send failed for sub {sub.get('id', '?')}: HTTP {status} {exc!r}", file=sys.stderr)
+                return False, endpoint
+            print(f"Push send failed for sub {sub.get('id', '?')}: HTTP {status} {exc!r}", file=sys.stderr)
+            return False, None
+
+    workers = max(1, min(max_workers, len(valid_subs)))
+    with ThreadPoolExecutor(max_workers=workers) as executor:
+        futures = [executor.submit(_send_one, sub) for sub in valid_subs]
+        for future in as_completed(futures):
+            ok, dead_ep = future.result()
+            if ok:
+                sent += 1
+            elif dead_ep:
+                dead_endpoints.append(dead_ep)
     return sent, dead_endpoints
 
 
@@ -263,7 +283,7 @@ def _require_env(name: str) -> str:
 
 
 def main(argv: Optional[list[str]] = None) -> int:
-    parser = argparse.ArgumentParser(description="Atletico Highlights spoiler-free Web Push sender")
+    parser = argparse.ArgumentParser(description="FC Seoul Highlights spoiler-free Web Push sender")
     parser.add_argument("--base-url", default=os.environ.get("PUSH_BASE_URL", DEFAULT_BASE_URL))
     sub = parser.add_subparsers(dest="command", required=True)
 
@@ -311,10 +331,10 @@ def main(argv: Optional[list[str]] = None) -> int:
                 return 0
             target = _site_url(args.base_url, args.env)
             payload = {
-                "title": f"새 경기 하이라이트 등록 테스트 ({'DEV' if args.env == 'dev' else 'UCL'})",
-                "body": "PSV vs AT 마드리드 하이라이트가 올라왔습니다. 지금 확인해 보세요!",
+                "title": f"새 경기 하이라이트 등록 테스트 ({'DEV' if args.env == 'dev' else 'K LEAGUE 1'})",
+                "body": "강원 vs FC서울 하이라이트가 올라왔습니다. 지금 확인해 보세요!",
                 "url": target,
-                "tag": f"atleti-{args.env}-test",
+                "tag": f"fcseoul-{args.env}-test",
             }
             sent, dead = send_web_push_batch(
                 subs,

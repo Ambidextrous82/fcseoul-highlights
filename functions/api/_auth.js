@@ -5,7 +5,7 @@
  * HttpOnly, SameSite=Strict session cookies.
  */
 
-export const SESSION_COOKIE = "atleti_admin_session";
+export const SESSION_COOKIE = "fcseoul_admin_session";
 export const SESSION_TTL_SECONDS = 60 * 60 * 24; // 24 hours
 
 const encoder = new TextEncoder();
@@ -56,7 +56,7 @@ async function sha256Bytes(text) {
 async function getSigningKey(env) {
   const secret = String(env?.ADMIN_SESSION_SECRET || env?.ADMIN_PASSWORD || "").trim();
   if (!secret) return null;
-  const keyMaterial = await sha256Bytes(`atleti-admin-v1:${secret}`);
+  const keyMaterial = await sha256Bytes(`fcseoul-admin-v1:${secret}`);
   return crypto.subtle.importKey(
     "raw",
     keyMaterial,

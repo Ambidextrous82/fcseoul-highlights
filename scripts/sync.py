@@ -1,4 +1,4 @@
-"""Sync official Atletico de Madrid highlights into docs/data/highlights.json.
+"""Sync official FC Seoul highlights into docs/data/highlights.json.
 
 Usage:  python scripts/sync.py [--data PATH]
 
